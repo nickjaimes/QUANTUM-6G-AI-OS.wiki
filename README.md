@@ -1,9 +1,5 @@
 QUANTUM 6G AI OS: UNIVERSAL PROTECTION AND EVOLUTION
 
-https://img.shields.io/badge/Version-1.0.0-blue
-https://img.shields.io/badge/Release-January_2026-green
-https://img.shields.io/badge/Classification-Universal_Protection-red
-https://img.shields.io/badge/Status-Research_&_Development-orange
 
 🌌 Overview
 
